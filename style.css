@@ -1,0 +1,47 @@
+body{
+    margin: 0;
+    background-image: url(facebook.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 120px;
+}
+
+.navbar button{
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+    border-radius: 8px;
+    height: 48px;
+    width: 100px;
+    margin: 20px;
+    font-weight: 900;
+    font-size: 20;
+}
+
+.res{
+    font-size: 12px;
+    margin: 5px 0 0 7px;
+}
+
+.navbar ul{
+display: flex;
+list-style: none;
+}
+
+.navbar a{
+    padding: 10px;
+    font-size: 14px;
+    text-decoration: none;
+    color: white;
+}
+
+.navbar span{
+    display: flex;
+}
+
